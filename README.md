@@ -48,7 +48,7 @@ python examples/04-full-workflow/run.py
 
 Expected result: a four-node/five-edge synthetic directed graph, route `[0, 1, 3]` with length 200 m, and `output/graph.graphml` plus `output/route.geojson`. The live place query is skipped unless `OX_DEMO_PLACE` is set; the approved demo place remains intentionally unresolved. Run from a disposable working directory or remove only the generated `output/` artifacts after review. CI validates offline artifacts and retry contracts, not live Overpass behavior or the fleet Windows environment.
 
-## Quickstart
+## Patterns
 
 | # | Example | What it demonstrates | Status |
 |---|---------|----------------------|--------|
