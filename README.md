@@ -28,6 +28,10 @@ Geospatial developers who analyze streets, routes, and places from OpenStreetMap
 
 **Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 Fleet paths and versions below are a historical snapshot from the Oct 2026 creation wave; verify against the current fleet before use.
